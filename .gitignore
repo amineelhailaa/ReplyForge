@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Editors and notebooks
+.idea/
+.ipynb_checkpoints/
+
+# Experiment outputs
+wandb/
+mlruns/
+lightning_logs/
+runs/
+checkpoint-*/
+
+# Datasets and trained models
+data/raw/*
+data/interim/*
+data/processed/*
+data/splits/*
+models/lora/*
+models/qlora/*
+models/final/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!data/splits/.gitkeep
+!models/lora/.gitkeep
+!models/qlora/.gitkeep
+!models/final/.gitkeep
